@@ -1,0 +1,13 @@
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-F_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-In1_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-In2_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-B_Cu.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-F_Paste.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-B_Paste.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-F_Silkscreen.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-B_Silkscreen.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-F_Mask.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-B_Mask.gbr'.
+Plotted to 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-Edge_Cuts.gbr'.
+Created Gerber job file 'C:\Users\HIRUSHA GIMHAN\OneDrive\Documents\KiCad\12V_5A Isolated Flyback SMPS\12V_5A Isolated Flyback SMPS-job.gbrjob'.
+Info: Done.
